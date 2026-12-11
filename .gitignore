@@ -1,0 +1,30 @@
+# Executable files
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.map
+*.d
+
+# Build folders
+build/
+Debug/
+Release/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Backup files
+*.bak
+*~
